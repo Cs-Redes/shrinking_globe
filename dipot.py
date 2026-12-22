@@ -9,6 +9,7 @@ Esta versión incluye modificaciones y extensiones.
 """
 
 import itertools
+import matplotlib as mpl
 import matplotlib.cm as cm
 import matplotlib.pyplot as plt
 import numbers
@@ -261,9 +262,13 @@ class DiagramaDePotencia:
 
     def _sentido_ah(self, A: np.ndarray, B: np.ndarray, C: np.ndarray) -> bool:
         """
-        Evalúa si los vértices del triángulo en el plano están en sentido antihorario.        
+        Evalúa si los vértices del triángulo en el plano están en sentido antihorario.
+        
         """
-        return np.cross(B - A, C - A) > 0
+        AB = B - A
+        AC = C - A
+        return AB[0] * AC[1] - AB[1] * AC[0] > 0
+        # return np.cross(B - A, C - A) > 0
         
     
     def _caras_inferiores_de_envolvente(self) -> None:
@@ -457,7 +462,11 @@ class DiagramaDePotencia:
         definido por el lado [vert_A_dom --> vert_B_dom] del dominio.
         Requiere que el dominio esté orientado en sentido antihorario.
         """
-        return np.cross(vert_B_dom - vert_A_dom, vert_celda - vert_A_dom) >= 0
+        AB = vert_B_dom - vert_A_dom
+        AC = vert_celda - vert_A_dom
+
+        return AB[0] * AC[1] - AB[1] * AC[0] >= 0
+        # return np.cross(vert_B_dom - vert_A_dom, vert_celda - vert_A_dom) >= 0
 
     def _intersectar_segmento(
         self, 
@@ -472,15 +481,16 @@ class DiagramaDePotencia:
         """
         d = vert_Q_celda - vert_P_celda
         e = vert_B_dom - vert_A_dom
-        denom = np.cross(d, e)
+        denom = d[0] * e[1] - d[1] * e[0]
         
         # Si el denoinador es cercano a cero devuvlo P
         if abs(denom) < 1e-14: 
             return vert_P_celda
 
-        t = np.cross(vert_A_dom - vert_P_celda, e) / denom
+        v = vert_A_dom - vert_P_celda
+        t = (v[0] * e[1] - v[1] * e[0]) / denom
 
-        return vert_P_celda + t*d
+        return vert_P_celda + t * d
 
 
     
@@ -809,9 +819,9 @@ class DiagramaDePotencia:
         if isinstance(paleta, ListedColormap):
             return paleta
         # Si la cadena coincide con alguna de las propias ('Marrón', 'Verde', 'Roja')
-        paleta_defecto = cm.get_cmap('tab20c')
+        paleta_defecto = mpl.colormaps['tab20c']
         return self._paletas.get(paleta, paleta_defecto)
-        
+
         
     def _graficar_diagrama(
         self,         
