@@ -171,10 +171,10 @@ try: # Los primeros dos df se construyen a la par porque se filtran entre sí
             'cod_m49': [158, 2003],
             'iso2_m49': ['TW', 'ZZ'],
             'iso3_m49': ['TWN', 'ZZZ'],
-            'pais_ES': ['Taiwán', 'Otros'], 
+            'pais_ES': ['China, provincia china de Taiwán', 'Otros'], 
             'region_ES': ['Asia', 'Región desconocida'],
             'subregion_ES': ['Asia oriental', 'Subregión desconocida'],
-            'pais_EN': ['Taiwan', 'Others'],
+            'pais_EN': ['China, Taiwan Province of China', 'Others'],
             'region_EN': ['Asia', 'Unknown region'],
             'subregion_EN': ['Eastern Asia', 'Unknown subregion'],
             # A Otros le asignamos False por practicidad, aunque no tiene significado

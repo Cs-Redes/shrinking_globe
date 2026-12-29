@@ -184,7 +184,7 @@ cod_m49,iso2_m49,iso3_m49,pais_ES,region_ES,subregion_ES,pais_EN,region_EN,subre
 792,TR,TUR,Türkiye,Asia,Asia occidental,Türkiye,Asia,Western Asia,False,False
 780,TT,TTO,Trinidad y Tabago,Américas,América Latina y el Caribe,Trinidad and Tobago,Americas,Latin America and the Caribbean,False,False
 798,TV,TUV,Tuvalu,Oceanía,Polinesia,Tuvalu,Oceania,Polynesia,True,False
-158,TW,TWN,Taiwán,Asia,Asia oriental,Taiwan,Asia,Eastern Asia,False,False
+158,TW,TWN,"China, provincia china de Taiwán",Asia,Asia oriental,"China, Taiwan Province of China",Asia,Eastern Asia,False,False
 834,TZ,TZA,República Unida de Tanzanía,África,África Subsahariana,United Republic of Tanzania,Africa,Sub-Saharan Africa,True,False
 804,UA,UKR,Ucrania,Europa,Europa oriental,Ukraine,Europe,Eastern Europe,False,False
 800,UG,UGA,Uganda,África,África Subsahariana,Uganda,Africa,Sub-Saharan Africa,True,True

@@ -13,7 +13,7 @@ cod_m49,iso3,name_en,name_es,subregion,region
 148,TCD,Chad,Chad,África Central,África
 152,CHL,Chile,Chile,América del Sur,América Latina y el Caribe
 156,CHN,China,China,Asia Oriental,Asia
-158,TWN,Taiwan,Taiwán,Asia Oriental,Asia
+158,TWN,"China, Taiwan Province of China","China, provincia china de Taiwán",Asia Oriental,Asia
 170,COL,Colombia,Colombia,América del Sur,América Latina y el Caribe
 174,COM,Comoros,Comoras,África Oriental,África
 178,COG,Congo,Congo,África Central,África
@@ -59,7 +59,7 @@ cod_m49,iso3,name_en,name_es,subregion,region
 328,GUY,Guyana,Guyana,América del Sur,América Latina y el Caribe
 332,HTI,Haiti,Haití,Caribe,América Latina y el Caribe
 340,HND,Honduras,Honduras,América Central,América Latina y el Caribe
-344,HKG,Hong Kong,Hong Kong,Asia Oriental,Asia
+344,HKG,"China, Hong Kong SAR","China, RAE de Hong Kong",Asia Oriental,Asia
 348,HUN,Hungary,Hungría,Europa Oriental,Europa
 352,ISL,Iceland,Islandia,Europa Septentrional,Europa
 356,IND,India,India,Asia Meridional,Asia
@@ -92,7 +92,7 @@ cod_m49,iso3,name_en,name_es,subregion,region
 44,BHS,Bahamas,Bahamas,Caribe,América Latina y el Caribe
 440,LTU,Lithuania,Lituania,Europa Septentrional,Europa
 442,LUX,Luxembourg,Luxemburgo,Europa Occidental,Europa
-446,MAC,Macao,Macao,Asia Oriental,Asia
+446,MAC,"China, Macao SAR","China, RAE de Macao",Asia Oriental,Asia
 450,MDG,Madagascar,Madagascar,África Oriental,África
 454,MWI,Malawi,Malawi,África Oriental,África
 458,MYS,Malaysia,Malasia,Asia Sudoriental,Asia
